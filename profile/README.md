@@ -14,7 +14,7 @@
   <br />
   <!-- SHOWCASE:START -->
   
-  <img src="https://raw.githubusercontent.com/GlzzLexi/.github/main/showcase.gif" alt="GlzzLexi Studios - Active Project Showcase" width="100%" />
+  <img src="https://raw.githubusercontent.com/GlzzLexi/.github/main/profile/showcase/showcase-d2ea791e.gif" alt="GlzzLexi Studios - Active Project Showcase" width="100%" />
     
   <!-- SHOWCASE:END -->
 
