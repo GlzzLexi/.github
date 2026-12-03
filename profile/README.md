@@ -5,7 +5,9 @@
 
   Independent Roblox studio specializing in modular Luau systems and incremental game releases.
 
-  [![Official Website](https://img.shields.io/badge/Official_Website-glzzlexi.me-ff758c.svg)](https://glzzlexi.me/)
+  [![Official Website](https://img.shields.io/badge/Official_Website-glzzlexi.me-4A0E1C.svg?style=flat)](https://glzzlexi.me/)
+  [![Discord](https://img.shields.io/badge/Discord-Join_GlzzLexi-5865F2.svg?logo=discord&logoColor=white)](https://discord.gg/ftN9bNYRDu)
+  [![YouTube](https://img.shields.io/badge/YouTube-@GlzzLexi-FF0000.svg?logo=youtube&logoColor=white)](https://www.youtube.com/@GlzzLexi)
   [![Status](https://img.shields.io/badge/Status-Active_Development-success.svg)](#)
   [![Platform](https://img.shields.io/badge/Platform-Roblox-00A2FF.svg)](https://create.roblox.com/)
   [![Language](https://img.shields.io/badge/Language-Luau-000000.svg)](https://luau.org/)
@@ -20,7 +22,7 @@
 
   <br /><br />
 
-  👉 **[Visit Our Official Studio Website & Community Greenlight: glzzlexi.me](https://glzzlexi.me/)**
+  👉 **[Website: glzzlexi.me](https://glzzlexi.me/)** &nbsp;&bull;&nbsp; **[Discord Community](https://discord.gg/ftN9bNYRDu)** &nbsp;&bull;&nbsp; **[YouTube @GlzzLexi](https://www.youtube.com/@GlzzLexi)**
 </div>
 
 ---
@@ -47,14 +49,16 @@ The studio is currently solo-operated. Its stated objective is to grow into a sm
 
 ### Untitled Anime Project (*Tensura*-Inspired)
 **Genre:** Systems-Driven RPG / Action & Progression  
-**Status:** `In Development (On Hold / Delayed)`
+**Status:** `In Active Development`
 
-Our flagship project in development and a core showcase of the studio's technical and creative vision. Inspired by *That Time I Got Reincarnated as a Slime (Tensura)*, this title focuses on deep progression mechanics, custom skill architectures, and immersive world-building built atop our modular Luau framework. While the timeline is currently extended to prioritize foundational studio systems and smaller milestone releases, it remains our premier passion project.
+Our flagship open-world project and a core showcase of the studio's technical and creative vision. Inspired by *That Time I Got Reincarnated as a Slime (Tensura)*, this title features walled capital exploration, the **Ancestral Lineage Atelier** (3D genetic family inheritance & origins), the **Demon World** dimension with the **Vessel Forge Altar**, custom combat styles, and culinary/survival progression built atop our modular Luau framework.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/GlzzLexi/.github/main/ANimegame.png" alt="Untitled Anime Project - Preview 1" width="32%" />
-  <img src="https://raw.githubusercontent.com/GlzzLexi/.github/main/ANimegame2.png" alt="Untitled Anime Project - Preview 2" width="32%" />
-  <img src="https://raw.githubusercontent.com/GlzzLexi/.github/main/ANimegame3.png" alt="Untitled Anime Project - Preview 3" width="32%" />
+  <img src="https://raw.githubusercontent.com/GlzzLexi/.github/main/anime_showcase_1.jpg" alt="Untitled Anime Project - Kingdom Open World & Provisions" width="32%" />
+  <img src="https://raw.githubusercontent.com/GlzzLexi/.github/main/anime_showcase_2.jpg" alt="Untitled Anime Project - Ancestral Lineage Atelier" width="32%" />
+  <img src="https://raw.githubusercontent.com/GlzzLexi/.github/main/anime_showcase_3.jpg" alt="Untitled Anime Project - Demon World Vessel Forge Altar" width="32%" />
+  <br />
+  <sub><i><b>[Live In-Engine Capture]</b> — Open-world Kingdom of Blumund plaza, 3D Ancestral Lineage Atelier customization, and Demon World Vessel Forge Altar gameplay.</i></sub>
 </div>
 
 ---
@@ -85,13 +89,15 @@ Our flagship project in development and a core showcase of the studio's technica
 **Status:** `In Active Production (Top Priority — Fast-Tracked Sprint)`
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/GlzzLexi/.github/main/CityBuilderPrototype.jpg" alt="AI-Generated Concept Prototype - Miniature Top-Down Nation Builder" width="85%" />
+  <img src="https://raw.githubusercontent.com/GlzzLexi/.github/main/country_showcase_1.jpg" alt="Untitled Nation & City-Builder - River Valley Bridge & Traffic" width="32%" />
+  <img src="https://raw.githubusercontent.com/GlzzLexi/.github/main/country_showcase_2.jpg" alt="Untitled Nation & City-Builder - Starting Scenarios & Workplaces" width="32%" />
+  <img src="https://raw.githubusercontent.com/GlzzLexi/.github/main/country_showcase_3.jpg" alt="Untitled Nation & City-Builder - International Trade & Caravan Routes" width="32%" />
   <br />
-  <sub><i><b>[Visual Concept & UI Prototype]</b> — Miniature top-down perspective preview illustrating macro-management, policy enactment, and autonomous territory evolution.</i></sub>
+  <sub><i><b>[Live In-Engine Gameplay]</b> — River Valley diorama simulation featuring live road networks & stone bridges, biome/workplace starting scenarios, and international caravan trade charters.</i></sub>
 </div>
 
-- **Concept Overview:** A macro-scale country and city-building simulation viewed from an elevated, miniature diorama perspective. Rather than micromanaging individual brick placements, players govern from above—enacting laws, setting economic policies, and watching their territory autonomously construct infrastructure and evolve in real time.
-- **Priority Escalation:** **Fast-tracked into primary production.** Because the core mechanics depend heavily on systemic UI logic, state management, and algorithmic simulation rather than massive art asset overhead, this project directly exercises our modular Luau framework (`studious-spoon`) and represents our most efficient path to a high-depth release.
+- **Current Build Overview:** Now running live in-engine as an interactive miniature diorama simulation. Players select founding terrain biomes and workplaces (*River Valley*, *Rustic Farmstead*, *Timber Lumber Camp*, *Granite Quarry*, *Frontier Trading Post*), sign **International Trade & Caravan Routes**, enact decrees, and govern growing autonomous cities with real-time builder queues and speed controls (`1x / 2x / 4x`).
+- **Priority Escalation:** **Fast-tracked into primary production.** Powered directly by our modular Luau state, economic, and UI architecture (`studious-spoon`).
 
 ---
 
@@ -156,6 +162,16 @@ Contributions, issues, and feedback are welcome through each repository.
 | 4. Expansion | Grow the team and begin larger-scale titles | Planned |
 
 Project visibility follows two tiers. Public projects receive full development logs and architecture breakdowns. Staged projects share the premise, core loop, and milestones, with assets kept private until launch.
+
+## Community & Official Channels
+
+| Channel | Link | What You'll Find |
+| :--- | :--- | :--- |
+| **Official Discord Server (`GlzzLexi`)** | **[discord.gg/ftN9bNYRDu](https://discord.gg/ftN9bNYRDu)** | Dedicated game rooms for **Untitled Anime Game** (`Tensura Open World`) & **Country Sim**, `1st Tester` auto-badges, devlogs, and live upload alerts |
+| **Official YouTube Channel** | **[youtube.com/@GlzzLexi](https://www.youtube.com/@GlzzLexi)** | Official trailers, update showcases, and behind-the-scenes devlogs |
+| **Official Studio Website** | **[glzzlexi.me](https://glzzlexi.me/)** | Standalone 3D desktop game expansion, greenlight voting booth, and studio dossier |
+
+---
 
 ## Join the Team
 
